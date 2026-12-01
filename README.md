@@ -7,7 +7,6 @@
   <br></br>
   🎯 Open to <b>ML Engineer and MLOps internships and co-ops for Spring 2027</b>.
 </p>
-###
 
 <div align="left">
   <img src="https://skillicons.dev/icons?i=python" height="44" alt="python" />
