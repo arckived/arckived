@@ -2,7 +2,7 @@
 
 ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=26&duration=3000&color=00F7FF&center=true&vCenter=true&width=650&lines=MS+in+AI+%40+Northeastern;NLP+and+RAG+Systems;MLOps+and+Model+Monitoring;Vision-Language-Action+Models)
 
-I'm doing my Master's in Artificial Intelligence at Northeastern University in Boston (graduating Dec 2027). Before that I worked as an AI Automation Analyst at Technip Energies and as an ML intern at C-DAC. I like building ML systems that go past the notebook: routed, monitored, containerized and tested against messy real inputs.
+I'm doing my Master's in Artificial Intelligence at Northeastern University in Boston (graduating Dec 2027). I like building ML systems that go past the notebook: routed, monitored, containerized and tested against messy real inputs.
 
 - 🎯 **Looking for:** ML Engineer and MLOps internship and co-op roles for **Spring 2027**
 - 🔭 **Currently working on:** stress-testing a 450M-parameter vision-language-action robot policy ([SmallHands](https://github.com/arckived/vla-study)) and building out MLOps labs
