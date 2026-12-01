@@ -101,7 +101,7 @@ Built a real-time drowsiness detection system and cut image processing time by 4
 
 What I've been listening to lately:
 
-[![Spotify now playing](https://spotify-github-profile.kittinanx.com/api/view?uid=qqeih0h1794hjqeme6hw8yfq0&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false)](https://github.com/kittinan/spotify-github-profile)
+<a href="https://github.com/kittinan/spotify-github-profile"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=qqeih0h1794hjqeme6hw8yfq0&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false" alt="Spotify now playing" width="280"></a>
 
 And my Duolingo streak, because it counts too:
 
