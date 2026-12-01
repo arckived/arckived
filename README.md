@@ -101,11 +101,11 @@ Built a real-time drowsiness detection system and cut image processing time by 4
 
 What I've been listening to lately:
 
-<a href="https://github.com/kittinan/spotify-github-profile"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=qqeih0h1794hjqeme6hw8yfq0&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false" alt="Spotify now playing" width="280"></a>
+<a href="https://github.com/kittinan/spotify-github-profile"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=qqeih0h1794hjqeme6hw8yfq0&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false" alt="Spotify now playing" width="220"></a>
 
 And my Duolingo streak, because it counts too:
 
-![Duolingo stats](https://duolingo-card.vercel.app/api?username=arc.bento&theme=dark)
+<img src="https://duolingo-card.vercel.app/api?username=arc.bento&theme=dark" alt="Duolingo stats" width="300">
 
 ## ✍️ Random Dev Quote
 
