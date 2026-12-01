@@ -38,9 +38,6 @@
   <img src="https://skillicons.dev/icons?i=linux" height="44" alt="linux" />
   <img width="8" />
 </div>
-
-###
-
 <br clear="both">
 
 <h3 align="left">Selected work</h3>
