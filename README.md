@@ -42,6 +42,14 @@ flowchart LR
   E -. "feedback" .-> B
 ```
 
+## 🤖 Same robot, same scene, different words
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/arckived/vla-study/main/assets/eval_episode.gif" width="45%" alt="Original instruction: success">
+  <img src="https://raw.githubusercontent.com/arckived/vla-study/main/assets/restruct_fail.gif" width="45%" alt="Reworded instruction: failure">
+</p>
+<p align="center"><em>Left: "pick up the ketchup and place it in the basket" ✅ &nbsp; Right: "put the ketchup into the basket" ❌<br/>From <a href="https://github.com/arckived/vla-study">SmallHands</a>, my SmolVLA robustness study.</em></p>
+
 ## 🧪 Things my models taught me
 
 - **Lower loss did not mean a better robot.** Tuning only the action module matched full fine-tuning at lower compute cost. ([SmallHands](https://github.com/arckived/vla-study))
@@ -96,6 +104,16 @@ Built a real-time drowsiness detection system and cut image processing time by 4
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arckived/arckived/output/github-snake.svg" />
   <img alt="github contribution snake" src="https://raw.githubusercontent.com/arckived/arckived/output/github-snake.svg" />
 </picture>
+
+## 🎧 Off the keyboard
+
+What I've been listening to lately:
+
+[![Spotify now playing](https://spotify-github-profile.kittinanx.com/api/view?uid=qqeih0h1794hjqeme6hw8yfq0&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false)](https://github.com/kittinan/spotify-github-profile)
+
+And my Duolingo streak, because it counts too:
+
+![Duolingo stats](https://duolingo-card.vercel.app/api?username=arc.bento&theme=dark)
 
 ## ✍️ Random Dev Quote
 
