@@ -42,14 +42,6 @@ flowchart LR
   E -. "feedback" .-> B
 ```
 
-## 🤖 Same robot, same scene, different words
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/arckived/vla-study/main/assets/eval_episode.gif" width="45%" alt="Original instruction: success">
-  <img src="https://raw.githubusercontent.com/arckived/vla-study/main/assets/restruct_fail.gif" width="45%" alt="Reworded instruction: failure">
-</p>
-<p align="center"><em>Left: "pick up the ketchup and place it in the basket" ✅ &nbsp; Right: "put the ketchup into the basket" ❌<br/>From <a href="https://github.com/arckived/vla-study">SmallHands</a>, my SmolVLA robustness study.</em></p>
-
 ## 🧪 Things my models taught me
 
 - **Lower loss did not mean a better robot.** Tuning only the action module matched full fine-tuning at lower compute cost. ([SmallHands](https://github.com/arckived/vla-study))
