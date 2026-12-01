@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=210&section=header&text=Archita&fontSize=72&fontColor=ffffff&fontAlignY=36&desc=I%20break%20models%20on%20purpose%2C%20so%20they%20don%27t%20break%20in%20production&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Archita">
+  <img src="assets/banner.svg" width="100%" alt="Archita: I break models on purpose, so they don't break in production">
 </p>
 
 <p align="center">
