@@ -87,7 +87,7 @@ Built a real-time drowsiness detection system and cut image processing time by 4
 
 ## 📈 Contribution Graph
 
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=arckived&theme=github-compact)
+![Contribution graph](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=arckived&theme=github_dark)
 
 ## 🐍 Contribution Snake
 
@@ -96,6 +96,10 @@ Built a real-time drowsiness detection system and cut image processing time by 4
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arckived/arckived/output/github-snake.svg" />
   <img alt="github contribution snake" src="https://raw.githubusercontent.com/arckived/arckived/output/github-snake.svg" />
 </picture>
+
+## ✍️ Random Dev Quote
+
+![Random dev quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
 
