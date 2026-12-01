@@ -2,67 +2,61 @@
   <img src="assets/banner.svg" width="100%" alt="Archita: I break models on purpose, so they don't break in production">
 </p>
 
-<p align="center">
-  <a href="https://arckived.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-7F5AF0?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/archita-409603203/"><img src="https://img.shields.io/badge/LinkedIn-2CB67D?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:archita.l@northeastern.edu"><img src="https://img.shields.io/badge/Email-7F5AF0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/arckived/Resume_Archita"><img src="https://img.shields.io/badge/Resume-2CB67D?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"></a>
+<h3 align="left">Hi, I'm Archita</h3>
+
+<p align="left">
+  MS in Artificial Intelligence at Northeastern University. I build NLP, RAG and MLOps systems,<br/>
+  and I like finding out where models break before users do.<br/><br/>
+  🎯 Open to <b>ML Engineer and MLOps internships and co-ops for Spring 2027</b>.
 </p>
 
-> [!TIP]
-> **Open to ML Engineer and MLOps internships and co-ops for Spring 2027.** Based in Boston, happy to relocate.
+###
 
-```python
-class Archita:
-    school    = "MS in Artificial Intelligence @ Northeastern University (Dec 2027)"
-    building  = ["NLP and RAG systems", "MLOps pipelines", "robot policy evaluation"]
-    believes  = "a model isn't done until it's served, monitored and stress-tested"
-    published = ["Chatbots for Healthcare (ICCTRDA 2025)",
-                 "Non-Invasive Health Monitoring and Fitness Scoring (IJHTM 2024)"]
-    fun_fact  = "my robot could pick up the ketchup, until I said 'put' instead of 'pick up'"
-```
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=python" height="44" alt="python" />
+  <img width="8" />
+  <img src="https://skillicons.dev/icons?i=pytorch" height="44" alt="pytorch" />
+  <img width="8" />
+  <img src="https://skillicons.dev/icons?i=tensorflow" height="44" alt="tensorflow" />
+  <img width="8" />
+  <img src="https://skillicons.dev/icons?i=sklearn" height="44" alt="scikit-learn" />
+  <img width="8" />
+  <img src="https://skillicons.dev/icons?i=opencv" height="44" alt="opencv" />
+  <img width="8" />
+  <img src="https://skillicons.dev/icons?i=postgres" height="44" alt="postgresql" />
+  <img width="8" />
+  <img src="https://skillicons.dev/icons?i=docker" height="44" alt="docker" />
+  <img width="8" />
+  <img src="https://skillicons.dev/icons?i=fastapi" height="44" alt="fastapi" />
+  <img width="8" />
+  <img src="https://skillicons.dev/icons?i=aws" height="44" alt="aws" />
+  <img width="8" />
+  <img src="https://skillicons.dev/icons?i=githubactions" height="44" alt="github actions" />
+  <img width="8" />
+  <img src="https://skillicons.dev/icons?i=grafana" height="44" alt="grafana" />
+  <img width="8" />
+  <img src="https://skillicons.dev/icons?i=prometheus" height="44" alt="prometheus" />
+  <img width="8" />
+  <img src="https://skillicons.dev/icons?i=git" height="44" alt="git" />
+  <img width="8" />
+  <img src="https://skillicons.dev/icons?i=linux" height="44" alt="linux" />
+  <img width="8" />
+</div>
 
-<h2 align="center">Selected Work</h2>
+###
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🦾 <a href="https://github.com/arckived/vla-study">SmallHands</a></h3>
-      Fine-tuned a 450M-parameter vision-language-action policy to <b>65%</b> task success, then showed it collapses to <b>0 to 26%</b> when instructions are just reworded.<br/><br/>
-      <code>PyTorch</code> <code>LeRobot</code> <code>Hugging Face</code> <code>MuJoCo</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📨 <a href="https://github.com/arckived/comms">Comms Triage</a></h3>
-      Slack request router for a 5-team comms group. <b>95%</b> accuracy, <b>68%</b> auto-routed, the rest go to a one-click human review queue.<br/><br/>
-      <code>MiniLM</code> <code>FAISS</code> <code>FastAPI</code> <code>Postgres</code> <code>Docker</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🍳 <a href="https://github.com/arckived/SousChef">SousChef</a></h3>
-      Hybrid recommender and RAG cooking assistant over <b>20K</b> recipes and <b>500K</b> interactions, answering with cited sources.<br/><br/>
-      <code>Sentence Transformers</code> <code>FAISS</code> <code>SVD</code> <code>Streamlit</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔭 <a href="https://github.com/arckived/model-watchtower">Model Watchtower</a></h3>
-      FastAPI model service with live Prometheus and Grafana dashboards tracking confidence, latency and data drift.<br/><br/>
-      <code>FastAPI</code> <code>Prometheus</code> <code>Grafana</code> <code>Docker</code>
-    </td>
-  </tr>
-</table>
+<br clear="both">
+
+<h3 align="left">Selected work</h3>
+
+- [**SmallHands**](https://github.com/arckived/vla-study) · stress-testing a 450M-parameter robot policy: 65% success, 0 to 26% when instructions are reworded
+- [**Comms Triage**](https://github.com/arckived/comms) · Slack request router, 95% accuracy, uncertain requests go to human review
+- [**SousChef**](https://github.com/arckived/SousChef) · RAG cooking assistant and recommender over 20K recipes, with cited answers
+- [**Model Watchtower**](https://github.com/arckived/model-watchtower) · FastAPI model service with Prometheus and Grafana drift monitoring
 
 <details>
-<summary><b>More projects</b></summary>
+<summary><b>How my projects connect</b></summary>
 <br/>
-
-- [**PoseMotion Coach**](https://github.com/arckived/PoseMotion-Coach): real-time webcam fitness coach with rep counting and form feedback (MediaPipe, LSTM, Transformers)
-- [**Drowsiness Detection**](https://github.com/arckived/Drowsiness-Detection-System): eye-state (98.7%) and yawn (95.1%) detection with audio alerts, built at C-DAC (TensorFlow, OpenCV)
-- [**MarketMind AI**](https://github.com/arckived/MarketMind-AI): stock market regime detection with 1 week to 1 year forecasts (scikit-learn, Streamlit)
-- [**Wine Quality Sommelier**](https://github.com/arckived/mlops-docker-lab): trainer, dashboard and Postgres logger as three containers (Docker Compose)
-
-</details>
-
-<h2 align="center">How It All Connects</h2>
 
 ```mermaid
 flowchart LR
@@ -77,7 +71,11 @@ flowchart LR
   class B,D green
 ```
 
-<h2 align="center">Things My Models Taught Me</h2>
+</details>
+
+<details>
+<summary><b>Things my models taught me</b></summary>
+<br/>
 
 | | Lesson | Where I learned it |
 |:-:|---|---|
@@ -87,39 +85,30 @@ flowchart LR
 | 04 | **Accuracy is not enough in production.** Watch confidence and input drift, not just the test score. | [Model Watchtower](https://github.com/arckived/model-watchtower) |
 | 05 | **Be honest about what an evaluation proves.** In-catalog retrieval scores come with their limits stated. | [SousChef](https://github.com/arckived/SousChef) |
 
-<h2 align="center">Where I've Worked</h2>
+</details>
 
-```text
-2025   AI Automation Analyst · Technip Energies
-       Sentence-BERT ticket classifier for ERP support, 0.80 confidence
-       threshold routing uncertain cases to human review
+<details>
+<summary><b>Experience</b></summary>
+<br/>
 
-2023   Machine Learning Intern · C-DAC (MeitY, Govt. of India)
-       Real-time drowsiness detection, 40% faster image processing,
-       fed into a later research study
-```
+- **AI Automation Analyst, Technip Energies** (2025) · Sentence-BERT ticket classifier with confidence-based human review
+- **Machine Learning Intern, C-DAC** (2023 to 2024) · real-time drowsiness detection, 40% faster image processing
 
-<h2 align="center">Toolbox</h2>
+</details>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,r,postgres,pytorch,tensorflow,sklearn,opencv&theme=dark&perline=8" alt="Languages and ML"><br/>
-  <img src="https://skillicons.dev/icons?i=docker,fastapi,aws,githubactions,grafana,prometheus,git,linux&theme=dark&perline=8" alt="MLOps and tools">
-</p>
+###
 
-<p align="center">
-  <code>Hugging Face</code> <code>LeRobot</code> <code>FAISS</code> <code>RAG</code> <code>Sentence Transformers</code> <code>MediaPipe</code> <code>Streamlit</code> <code>Snowflake</code> <code>SageMaker</code> <code>Power BI</code>
-</p>
+<br clear="both">
 
-<h2 align="center">Activity</h2>
+<div align="left">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=arckived&theme=tokyonight" height="140" alt="stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=arckived&theme=tokyonight" height="140" alt="languages" />
+  <img src="https://streak-stats.demolab.com?user=arckived&theme=tokyonight&hide_border=true&ring=7F5AF0&fire=2CB67D&currStreakLabel=2CB67D" height="140" alt="streak" />
+</div>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=arckived&theme=tokyonight" height="165" alt="Stats">
-  <img src="https://streak-stats.demolab.com?user=arckived&theme=tokyonight&hide_border=true&ring=7F5AF0&fire=2CB67D&currStreakLabel=2CB67D" height="165" alt="Streak">
-</p>
+###
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=arckived&theme=tokyonight" width="100%" alt="Contributions">
-</p>
+<br clear="both">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arckived/arckived/output/github-snake-dark.svg" />
@@ -127,21 +116,30 @@ flowchart LR
   <img alt="contribution snake" src="https://raw.githubusercontent.com/arckived/arckived/output/github-snake.svg" />
 </picture>
 
-<h2 align="center">Off the Clock</h2>
+###
 
-<table align="center">
-  <tr>
-    <th>🎵 On repeat</th>
-    <th>🦉 Duolingo, because it counts too</th>
-  </tr>
-  <tr>
-    <td align="center" valign="middle"><a href="https://github.com/kittinan/spotify-github-profile"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=qqeih0h1794hjqeme6hw8yfq0&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false" alt="Spotify now playing" width="220"></a></td>
-    <td align="center" valign="middle"><img src="https://duolingo-card.vercel.app/api?username=arc.bento&theme=dark" alt="Duolingo stats" width="340"></td>
-  </tr>
-</table>
+<div align="left">
+  <a href="https://github.com/kittinan/spotify-github-profile"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=qqeih0h1794hjqeme6hw8yfq0&cover_image=false&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false" height="140" alt="Spotify now playing" /></a>
+  <img src="https://duolingo-card.vercel.app/api?username=arc.bento&theme=dark" height="140" alt="Duolingo stats" />
+</div>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=arckived&label=visitors&color=7F5AF0&style=for-the-badge" alt="Visitors">
-</p>
+###
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2CB67D,100:7F5AF0&height=110&section=footer" width="100%" alt="">
+<div align="left">
+  <a href="https://arckived.netlify.app/" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Portfolio&logo=netlify&label=&color=black&logoColor=white&style=for-the-badge" height="30" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/archita-409603203/" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=black&logoColor=white&style=for-the-badge" height="30" alt="LinkedIn" />
+  </a>
+  <a href="mailto:archita.l@northeastern.edu" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Email&logo=gmail&label=&color=black&logoColor=white&style=for-the-badge" height="30" alt="Email" />
+  </a>
+  <a href="https://github.com/arckived/Resume_Archita" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Resume&logo=readdotcv&label=&color=black&logoColor=white&style=for-the-badge" height="30" alt="Resume" />
+  </a>
+</div>
+
+###
+
+<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=arckived.arckived&left_color=black&left_text=Visitors" />
