@@ -5,7 +5,7 @@
 <h3 align="left">Hi, I'm Archita</h3>
 
 <p align="left">
-  MS in Artificial Intelligence at Northeastern University. I build NLP, RAG and MLOps systems,<br/>.<br/><br/>
+  MS in Artificial Intelligence at Northeastern University. I build NLP, RAG and MLOps systems.<br/>
   🎯 Open to <b>ML Engineer and MLOps internships and co-ops for Spring 2027</b>.
 </p>
 
