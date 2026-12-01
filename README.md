@@ -4,7 +4,7 @@
 
 I'm doing my Master's in Artificial Intelligence at Northeastern University in Boston (graduating Dec 2027). Before that I worked as an AI Automation Analyst at Technip Energies and as an ML intern at C-DAC. I like building ML systems that go past the notebook: routed, monitored, containerized and tested against messy real inputs.
 
-- 🎯 **Looking for:** ML Engineer and MLOps internships and co-op roles
+- 🎯 **Looking for:** ML Engineer and MLOps internship and co-op roles for **Spring 2027**
 - 🔭 **Currently working on:** stress-testing a 450M-parameter vision-language-action robot policy ([SmallHands](https://github.com/arckived/vla-study)) and building out MLOps labs
 - 🌱 **Learning right now:** MLOps, model monitoring, and robotics policies
 - 👯 **Open to collaborating on:** NLP, RAG, retrieval systems, and applied computer vision
