@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="60%" alt="Archita: I break models on purpose, so they don't break in production">
+  <img src="assets/banner.svg" width="100%" alt="Archita: I break models on purpose, so they don't break in production">
 </p>
 
 <p align="center">
