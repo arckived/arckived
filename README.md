@@ -2,8 +2,6 @@
   <img src="assets/banner.svg" width="100%" alt="Archita: I break models on purpose, so they don't break in production">
 </p>
 
-<h3 align="left">Hi, I'm Archita</h3>
-
 <p align="left">
   MS in Artificial Intelligence at Northeastern University. I build NLP, RAG and MLOps systems.<br/>
   🎯 Open to <b>ML Engineer and MLOps internships and co-ops for Spring 2027</b>.
