@@ -46,7 +46,6 @@
 - [**AdaptiveRL**](https://github.com/arckived/adaptiverl) · PPO scheduler for CPU/GPU clusters that beat the best rule-based baseline in 5 of 5 seeds, cutting missed deadlines by 44%
 - [**Comms Triage**](https://github.com/arckived/comms) · Slack request router with 95% accuracy that auto-routes 68% of requests and sends uncertain ones to human review
 - [**SousChef**](https://github.com/arckived/SousChef) · RAG cooking assistant and hybrid recommender over 20K recipes and 500K interactions, with cited answers
-- [**Model Watchtower**](https://github.com/arckived/model-watchtower) · FastAPI model service with Prometheus and Grafana dashboards that catch data drift before it hurts predictions
 - [**PoseMotion-Coach**](https://github.com/arckived/PoseMotion-Coach) · Real-time webcam exercise coach with an LSTM reaching 93% accuracy, plus live rep counting
 
 <details>
