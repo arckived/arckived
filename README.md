@@ -42,10 +42,12 @@
 
 <h3 align="left">Selected work</h3>
 
-- [**SmallHands**](https://github.com/arckived/vla-study) · stress-testing a 450M-parameter robot policy: 65% success, 0 to 26% when instructions are reworded
-- [**Comms Triage**](https://github.com/arckived/comms) · Slack request router, 95% accuracy, uncertain requests go to human review
-- [**SousChef**](https://github.com/arckived/SousChef) · RAG cooking assistant and recommender over 20K recipes, with cited answers
-- [**Model Watchtower**](https://github.com/arckived/model-watchtower) · FastAPI model service with Prometheus and Grafana drift monitoring
+- [**SmallHands**](https://github.com/arckived/vla-study) · Fine-tuned a 450M-parameter robot policy to 65% task success, then showed it breaks when instructions are simply reworded
+- [**AdaptiveRL**](https://github.com/arckived/adaptiverl) · PPO scheduler for CPU/GPU clusters that beat the best rule-based baseline in 5 of 5 seeds, cutting missed deadlines by 44%
+- [**Comms Triage**](https://github.com/arckived/comms) · Slack request router with 95% accuracy that auto-routes 68% of requests and sends uncertain ones to human review
+- [**SousChef**](https://github.com/arckived/SousChef) · RAG cooking assistant and hybrid recommender over 20K recipes and 500K interactions, with cited answers
+- [**Model Watchtower**](https://github.com/arckived/model-watchtower) · FastAPI model service with Prometheus and Grafana dashboards that catch data drift before it hurts predictions
+- [**PoseMotion-Coach**](https://github.com/arckived/PoseMotion-Coach) · Real-time webcam exercise coach with an LSTM reaching 93% accuracy, plus live rep counting
 
 <details>
 <summary><b>How my projects connect</b></summary>
